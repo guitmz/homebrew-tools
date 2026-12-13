@@ -1,28 +1,28 @@
 class Syscall < Formula
   desc "Explore Linux system calls from your terminal"
   homepage "https://github.com/guitmz/syscall"
-  version "0.2.2"
+  version "0.2.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/guitmz/syscall/releases/download/v0.2.2/syscall_v0.2.2_darwin_arm64.tar.gz"
-      sha256 "041994faf26b1f1056791586b71e15794a0a74d6abe2da50df124f02e6a23e1a"
+      url "https://github.com/guitmz/syscall/releases/download/v0.2.3/syscall_v0.2.3_darwin_arm64.tar.gz"
+      sha256 "d0e43a353808cc17bd14e8135bae72c1db6704784ca1317ebda05383809363e4"
     end
     on_intel do
-      url "https://github.com/guitmz/syscall/releases/download/v0.2.2/syscall_v0.2.2_darwin_amd64.tar.gz"
-      sha256 "5f9a3078b895fe88cef067431ea7b7b8f1dd53db1dbd9f29037a10cce096674a"
+      url "https://github.com/guitmz/syscall/releases/download/v0.2.3/syscall_v0.2.3_darwin_amd64.tar.gz"
+      sha256 "27f7bd499b77c908d911a8a0b03f5e782de9123605f825cf2135938c27b2daeb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/guitmz/syscall/releases/download/v0.2.2/syscall_v0.2.2_linux_arm64.tar.gz"
-      sha256 "2897c77c6b79fa3c24944e8fc28e530e1974372014ddc4c15632a157cda058f2"
+      url "https://github.com/guitmz/syscall/releases/download/v0.2.3/syscall_v0.2.3_linux_arm64.tar.gz"
+      sha256 "53b8a190c2e92b09762da3bbb97094502348b2ca74920e93de1d2b8a396e7395"
     end
     on_intel do
-      url "https://github.com/guitmz/syscall/releases/download/v0.2.2/syscall_v0.2.2_linux_amd64.tar.gz"
-      sha256 "74b8f86337ca2111176287f8fcc7ca5c19b571f22904500ff59a335884514168"
+      url "https://github.com/guitmz/syscall/releases/download/v0.2.3/syscall_v0.2.3_linux_amd64.tar.gz"
+      sha256 "ac6183617b7ea3fe5f473889376e75460161abf8ab4be7d9f4b89229b598ff8a"
     end
   end
 
